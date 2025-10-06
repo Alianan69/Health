@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeptideLab - Premium Peptide Products</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#1E40AF'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        body { font-family: 'Inter', sans-serif; }
+        .filter-checkbox { appearance: none; }
+        .filter-checkbox:checked { background-color: #3B82F6; }
+        .price-range { appearance: none; background: #E5E7EB; }
+        .price-range::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; border-radius: 50%; background: #3B82F6; cursor: pointer; }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-gray-900">PeptideLab</h1>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary font-medium">Products</a>
+                    <a href="#" class="text-gray-700 hover:text-primary font-medium">Categories</a>
+                    <a href="#" class="text-gray-700 hover:text-primary font-medium">Research</a>
+                    <a href="#" class="text-gray-700 hover:text-primary font-medium">About</a>
+                    <a href="#" class="text-gray-700 hover:text-primary font-medium">Contact</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="w-10 h-10 flex items-center justify-center text-gray-600 hover:text-primary">
+                        <i class="ri-search-line text-xl"></i>
+                    </button>
+                    <button class="w-10 h-10 flex items-center justify-center text-gray-600 hover:text-primary">
+                        <i class="ri-user-line text-xl"></i>
+                    </button>
+                    <button class="w-10 h-10 flex items-center justify-center text-gray-600 hover:text-primary relative">
+                        <i class="ri-shopping-cart-line text-xl"></i>
+                        <span class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative h-screen bg-cover bg-center bg-no-repeat" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20laboratory%20with%20clean%20white%20surfaces%2C%20scientific%20equipment%2C%20peptide%20vials%20and%20bottles%20arranged%20on%20pristine%20white%20countertops%2C%20bright%20natural%20lighting%2C%20minimalist%20aesthetic%2C%20professional%20medical%20research%20environment%2C%20high-tech%20laboratory%20setting%20with%20glass%20containers%20and%20scientific%20instruments%2C%20clean%20and%20sterile%20atmosphere&width=1920&height=1080&seq=hero1&orientation=landscape')">
+            <div class="absolute inset-0 bg-white bg-opacity-40"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+                <div class="w-full max-w-2xl">
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                        Premium Peptides for
+                        <span class="text-primary">Optimal Health</span>
+                    </h1>
+                    <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                        Discover our scientifically-backed peptide collection designed to enhance performance, recovery, and longevity. Each product is rigorously tested for purity and potency.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 !rounded-button font-semibold hover:bg-secondary transition-colors whitespace-nowrap">
+                            Shop Products
+                        </button>
+                        <button class="border-2 border-gray-300 text-gray-700 px-8 py-4 !rounded-button font-semibold hover:border-primary hover:text-primary transition-colors whitespace-nowrap">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Shop by Category</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Explore our comprehensive range of peptides, each carefully selected and tested for maximum efficacy and safety.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow cursor-pointer">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i class="ri-heart-pulse-line text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Recovery & Healing</h3>
+                        <p class="text-gray-600 mb-4">Accelerate recovery and promote tissue repair with our specialized healing peptides.</p>
+                        <span class="text-primary font-medium">12 Products →</span>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow cursor-pointer">
+                        <div class="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                            <i class="ri-flashlight-line text-2xl text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Performance</h3>
+                        <p class="text-gray-600 mb-4">Enhance physical performance and endurance with our performance-optimizing peptides.</p>
+                        <span class="text-primary font-medium">8 Products →</span>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow cursor-pointer">
+                        <div class="w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                            <i class="ri-time-line text-2xl text-purple-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Anti-Aging</h3>
+                        <p class="text-gray-600 mb-4">Support cellular regeneration and longevity with our anti-aging peptide formulations.</p>
+                        <span class="text-primary font-medium">6 Products →</span>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow cursor-pointer">
+                        <div class="w-16 h-16 bg-orange-100 rounded-lg flex items-center justify-center mb-6">
+                            <i class="ri-brain-line text-2xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Cognitive</h3>
+                        <p class="text-gray-600 mb-4">Boost mental clarity and cognitive function with our nootropic peptide compounds.</p>
+                        <span class="text-primary font-medium">4 Products →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row gap-8">
+                    <aside class="lg:w-1/4">
+                        <div class="bg-white rounded-xl p-6 shadow-sm sticky top-24">
+                            <h3 class="text-lg font-semibold text-gray-900 mb-6">Filter Products</h3>
+                            
+                            <div class="space-y-6">
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-3">Purpose</h4>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Muscle Building</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Recovery</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Anti-Aging</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Cognitive</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-3">Form</h4>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Powder</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Capsules</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" class="filter-checkbox w-4 h-4 rounded border-gray-300 mr-3">
+                                            <span class="text-gray-700">Liquid</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <h4 class="font-medium text-gray-900 mb-3">Price Range</h4>
+                                    <div class="space-y-3">
+                                        <input type="range" class="price-range w-full h-2 rounded-lg" min="0" max="500" value="250">
+                                        <div class="flex justify-between text-sm text-gray-600">
+                                            <span>$0</span>
+                                            <span>$500+</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full bg-primary text-white py-3 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                    Apply Filters
+                                </button>
+                            </div>
+                        </div>
+                    </aside>
+                    
+                    <div class="lg:w-3/4">
+                        <div class="flex justify-between items-center mb-8">
+                            <h2 class="text-3xl font-bold text-gray-900">All Products</h2>
+                            <div class="flex items-center space-x-4">
+                                <span class="text-gray-600">Sort by:</span>
+                                <select class="border border-gray-300 rounded-lg px-4 py-2 pr-8">
+                                    <option>Popularity</option>
+                                    <option>Price: Low to High</option>
+                                    <option>Price: High to Low</option>
+                                    <option>Newest</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                            <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                                <div class="aspect-square bg-gray-100 rounded-t-xl overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=premium%20peptide%20supplement%20bottle%20with%20clean%20white%20label%2C%20modern%20pharmaceutical%20packaging%2C%20high-quality%20glass%20vial%20with%20silver%20cap%2C%20minimalist%20design%20on%20white%20background%2C%20professional%20medical%20product%20photography&width=400&height=400&seq=product1&orientation=squarish" alt="BPC-157 Recovery Peptide" class="w-full h-full object-cover object-top">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">BPC-157 Recovery Peptide</h3>
+                                    <p class="text-gray-600 text-sm mb-4">Accelerates healing and tissue repair. Ideal for injury recovery and gut health support.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-2xl font-bold text-gray-900">$89.99</span>
+                                        <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                                <div class="aspect-square bg-gray-100 rounded-t-xl overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=elegant%20peptide%20capsules%20in%20clear%20bottle%20with%20modern%20label%20design%2C%20pharmaceutical%20grade%20supplements%2C%20professional%20product%20photography%20on%20white%20background%2C%20clean%20minimalist%20packaging&width=400&height=400&seq=product2&orientation=squarish" alt="TB-500 Healing Complex" class="w-full h-full object-cover object-top">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">TB-500 Healing Complex</h3>
+                                    <p class="text-gray-600 text-sm mb-4">Promotes cellular migration and angiogenesis for enhanced recovery and flexibility.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-2xl font-bold text-gray-900">$124.99</span>
+                                        <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                                <div class="aspect-square bg-gray-100 rounded-t-xl overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=premium%20peptide%20powder%20container%20with%20sleek%20black%20and%20white%20design%2C%20pharmaceutical%20grade%20supplement%20packaging%2C%20modern%20scientific%20product%20on%20white%20background%2C%20professional%20medical%20photography&width=400&height=400&seq=product3&orientation=squarish" alt="GHRP-6 Growth Hormone" class="w-full h-full object-cover object-top">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">GHRP-6 Growth Hormone</h3>
+                                    <p class="text-gray-600 text-sm mb-4">Stimulates natural growth hormone release for improved muscle growth and recovery.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-2xl font-bold text-gray-900">$156.99</span>
+                                        <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                                <div class="aspect-square bg-gray-100 rounded-t-xl overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=luxury%20peptide%20serum%20bottle%20with%20dropper%2C%20anti-aging%20skincare%20product%2C%20elegant%20glass%20container%20with%20gold%20accents%2C%20premium%20cosmeceutical%20packaging%20on%20white%20background&width=400&height=400&seq=product4&orientation=squarish" alt="Copper Peptide Serum" class="w-full h-full object-cover object-top">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Copper Peptide Serum</h3>
+                                    <p class="text-gray-600 text-sm mb-4">Advanced anti-aging formula that promotes collagen synthesis and skin regeneration.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-2xl font-bold text-gray-900">$67.99</span>
+                                        <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                                <div class="aspect-square bg-gray-100 rounded-t-xl overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=nootropic%20peptide%20supplement%20bottle%20with%20modern%20scientific%20design%2C%20cognitive%20enhancement%20product%2C%20clean%20pharmaceutical%20packaging%20with%20blue%20accents%20on%20white%20background&width=400&height=400&seq=product5&orientation=squarish" alt="Noopept Cognitive Enhancer" class="w-full h-full object-cover object-top">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Noopept Cognitive Enhancer</h3>
+                                    <p class="text-gray-600 text-sm mb-4">Powerful nootropic peptide for enhanced memory, focus, and cognitive performance.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-2xl font-bold text-gray-900">$78.99</span>
+                                        <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                                <div class="aspect-square bg-gray-100 rounded-t-xl overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=peptide%20injection%20vial%20with%20medical%20grade%20packaging%2C%20sterile%20pharmaceutical%20product%2C%20professional%20healthcare%20supplement%20in%20glass%20ampoule%20on%20white%20background&width=400&height=400&seq=product6&orientation=squarish" alt="Melanotan II Tanning" class="w-full h-full object-cover object-top">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Melanotan II Tanning</h3>
+                                    <p class="text-gray-600 text-sm mb-4">Promotes natural melanin production for safe, even tanning and UV protection.</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-2xl font-bold text-gray-900">$92.99</span>
+                                        <button class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12 text-center">
+                            <button class="bg-gray-100 text-gray-700 px-8 py-3 !rounded-button font-medium hover:bg-gray-200 transition-colors whitespace-nowrap">
+                                Load More Products
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose PeptideLab?</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        We're committed to providing the highest quality peptides backed by science and rigorous testing.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="ri-shield-check-line text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">99%+ Purity Guaranteed</h3>
+                        <p class="text-gray-600">
+                            Every batch is third-party tested for purity and potency. We provide certificates of analysis with each order.
+                        </p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="ri-truck-line text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Fast & Secure Shipping</h3>
+                        <p class="text-gray-600">
+                            Temperature-controlled shipping ensures product integrity. Free shipping on orders over $150.
+                        </p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="ri-customer-service-2-line text-3xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Expert Support</h3>
+                        <p class="text-gray-600">
+                            Our team of researchers and healthcare professionals are here to help with product selection and usage guidance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-primary rounded-3xl p-12 text-center">
+                    <h2 class="text-4xl font-bold text-white mb-4">Ready to Start Your Journey?</h2>
+                    <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+                        Join thousands of satisfied customers who trust PeptideLab for their peptide needs. Get 15% off your first order.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <button class="bg-white text-primary px-8 py-4 !rounded-button font-semibold hover:bg-gray-100 transition-colors whitespace-nowrap">
+                            Shop Now
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 !rounded-button font-semibold hover:bg-white hover:text-primary transition-colors whitespace-nowrap">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">PeptideLab</h3>
+                    <p class="text-gray-400 mb-6">
+                        Leading provider of premium peptides for health, performance, and longevity. Trusted by professionals worldwide.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700">
+                            <i class="ri-facebook-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700">
+                            <i class="ri-twitter-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-gray-700">
+                            <i class="ri-instagram-line text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Products</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Recovery Peptides</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Performance Enhancers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Anti-Aging</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Cognitive Support</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Shipping Info</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Returns</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Stay updated with the latest research and product releases.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400">
+                        <button class="bg-primary px-6 py-3 !rounded-button font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">© 2025 PeptideLab. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="filter-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('.filter-checkbox');
+            const priceRange = document.querySelector('.price-range');
+            
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    if (this.checked) {
+                        this.style.backgroundColor = '#3B82F6';
+                        this.style.borderColor = '#3B82F6';
+                    } else {
+                        this.style.backgroundColor = 'transparent';
+                        this.style.borderColor = '#D1D5DB';
+                    }
+                });
+            });
+            
+            if (priceRange) {
+                priceRange.addEventListener('input', function() {
+                    const value = this.value;
+                    const max = this.max;
+                    const percentage = (value / max) * 100;
+                    this.style.background = `linear-gradient(to right, #3B82F6 0%, #3B82F6 ${percentage}%, #E5E7EB ${percentage}%, #E5E7EB 100%)`;
+                });
+            }
+        });
+    </script>
+
+    <script id="cart-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            const addToCartButtons = document.querySelectorAll('button:contains("Add to Cart")');
+            const cartIcon = document.querySelector('.ri-shopping-cart-line').parentElement;
+            const cartCount = cartIcon.querySelector('span');
+            
+            let cartItems = 3;
+            
+            document.querySelectorAll('button').forEach(button => {
+                if (button.textContent.includes('Add to Cart')) {
+                    button.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        cartItems++;
+                        cartCount.textContent = cartItems;
+                        
+                        this.textContent = 'Added!';
+                        this.style.backgroundColor = '#10B981';
+                        
+                        setTimeout(() => {
+                            this.textContent = 'Add to Cart';
+                            this.style.backgroundColor = '#3B82F6';
+                        }, 2000);
+                    });
+                }
+            });
+        });
+    </script>
+
+    <script id="mobile-menu">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.createElement('button');
+            mobileMenuButton.className = 'md:hidden w-10 h-10 flex items-center justify-center text-gray-600';
+            mobileMenuButton.innerHTML = '<i class="ri-menu-line text-xl"></i>';
+            
+            const headerActions = document.querySelector('header .flex.items-center.space-x-4');
+            headerActions.insertBefore(mobileMenuButton, headerActions.firstChild);
+            
+            mobileMenuButton.addEventListener('click', function() {
+                const nav = document.querySelector('nav');
+                if (nav.classList.contains('hidden')) {
+                    nav.classList.remove('hidden');
+                    nav.classList.add('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'w-full', 'bg-white', 'shadow-lg', 'p-4');
+                } else {
+                    nav.classList.add('hidden');
+                    nav.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'w-full', 'bg-white', 'shadow-lg', 'p-4');
+                }
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+
+</script>
+</body>
+</html>
